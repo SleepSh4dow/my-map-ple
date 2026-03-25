@@ -48,7 +48,7 @@ Example: *"I always listen to English podcasts during my commute."*
 3. No installation or internet connection required (except for Google Fonts).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/SleepSh4dow/my-map-ple.git
 cd YOUR_REPO_NAME
 open mi-mapa-ple-completo.html
 ```
