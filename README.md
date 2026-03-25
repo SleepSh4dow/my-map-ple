@@ -35,7 +35,7 @@ Example: *"I always listen to English podcasts during my commute."*
 
 ```
 /
-├── mi-mapa-ple-completo.html   ← Main mind map file
+├── My-Map-PLE.html   ← Main mind map file
 └── README.md                   ← This file
 ```
 
